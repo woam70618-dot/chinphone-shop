@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Chinphone — ร้านมือถือพรีเมียม มือหนึ่งทุกรุ่น มือสองคุณภาพ พร้อมศูนย์ซ่อม จองคิวออนไลน์" />
+<meta name="theme-color" content="#F7F6F3" />
+<title>Chinphone | มือถือพรีเมียม มือสอง &amp; จองคิวซ่อม</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23101010'/%3E%3Crect x='10' y='5' width='12' height='22' rx='3' fill='none' stroke='%23F7F6F3' stroke-width='2'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+Thai:wght@400;500;600&amp;display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip" href="#main">ข้ามไปเนื้อหาหลัก</a>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <input type="checkbox" id="navToggle" class="nav-cb" aria-label="เปิดเมนูหลัก" />
+    <a class="logo" href="#home" aria-label="Chinphone - หน้าแรก">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="7" y="2.5" width="10" height="19" rx="3" />
+          <path d="M10.5 18.5h3" />
+        </svg>
+      </span>
+      <span class="logo-txt">Chinphone<small>PREMIUM PHONE &amp; CARE</small></span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="เมนูหลัก">
+      <a href="#home" data-i18n="nav.home">หน้าแรก</a>
+      <a href="#shop" data-i18n="nav.new">มือหนึ่ง</a>
+      <a href="#used" data-i18n="nav.used">มือสอง</a>
+      <a href="#booking" data-i18n="nav.booking">จองคิวซ่อม</a>
+      <a href="#track" data-i18n="nav.track">ติดตามคิว</a>
+      <a href="#contact" data-i18n="nav.contact">ติดต่อเรา</a>
+      <a href="#issue" data-i18n="nav.issue">แจ้งปัญหา</a>
+      <p class="nav-label">Chinphone</p>
+      <a href="#admin" data-i18n="nav.admin">แอดมิน</a>
+      <div class="nav-foot">
+        <a class="nav-line" href="https://line.me/R/ti/p/~Chinphone_89" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.9 9.9 0 0 1-3-.5L4 21l1.2-3.6A8 8 0 0 1 3 11.5 8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/></svg>
+          แชต LINE @Chinphone_89
+        </a>
+        <p class="nav-hours">เปิดทุกวัน 10:00 – 19:00 น.</p>
+      </div>
+    </nav>
+
+    <div class="hdr-tools">
+      <label class="lang-wrap" title="เปลี่ยนภาษา / Language">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" />
+        </svg>
+        <select id="langSelect" aria-label="เลือกภาษา">
+          <option value="th">ไทย</option>
+          <option value="en">EN</option>
+          <option value="zh">中文</option>
+          <option value="zhTW">繁中</option>
+          <option value="ja">日本語</option>
+          <option value="fr">FR</option>
+          <option value="ru">РУ</option>
+          <option value="vi">VI</option>
+          <option value="ko">한국어</option>
+          <option value="de">DE</option>
+        </select>
+      </label>
+
+      <button class="hdr-btn" id="loginBtn" type="button" aria-label="เข้าสู่ระบบ">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+          <circle cx="12" cy="8" r="3.6" /><path d="M4.5 20a7.5 7.5 0 0 1 15 0" />
+        </svg>
+        <span id="loginLabel">เข้าสู่ระบบ</span>
+      </button>
+
+      <a class="cart-link" href="#cart" aria-label="ดูตะกร้าสินค้า">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L21 8H6" />
+          <circle cx="10" cy="20" r="1.4" /><circle cx="18" cy="20" r="1.4" />
+        </svg>
+        <span class="cart-txt">ตะกร้า</span>
+        <span class="badge" id="cartCount">0</span>
+      </a>
+
+      <label class="nav-toggle" for="navToggle" aria-label="เปิดเมนูหลัก">
+        <span></span><span></span><span></span>
+      </label>
+    </div>
+    <label class="nav-scrim" for="navToggle" aria-hidden="true"></label>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HOME ================= -->
+  <section id="view-home" class="view">
+    <div class="hero">
+      <div class="hero-glow g1" aria-hidden="true"></div>
+      <div class="hero-glow g2" aria-hidden="true"></div>
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <span class="pill">PREMIUM SELECTION • รับประกันศูนย์ไทย</span>
+          <h1>มือถือระดับพรีเมียม<br /><span class="gold">คัดสรรทุกแบรนด์</span><br />พร้อมศูนย์ซ่อม</h1>
+          <p>มือหนึ่งรุ่นล่าสุด มือสองคุณภาพตรวจสภาพทุกเครื่อง และระบบจองคิวซ่อมออนไลน์ที่รู้ราคาก่อนตัดสินใจ</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#shop">ชมคอลเลกชัน</a>
+            <a class="btn btn-outline-light" href="#used">ดูมือสองคุณภาพ</a>
+          </div>
+          <ul class="hero-stats">
+            <li><strong>11</strong><span>แบรนด์ชั้นนำ</span></li>
+            <li><strong>90 วัน</strong><span>รับประกันงานซ่อม</span></li>
+            <li><strong>30 วัน</strong><span>รับประกันเครื่องมือสอง</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-phone" id="heroPhone"></div>
+          <div class="chip-float cf-1">ตรวจสภาพ 32 จุด</div>
+          <div class="chip-float cf-2">ผ่อน 0% สูงสุด 10 เดือน</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section">
+      <div class="section-head">
+        <div><h2>มือหนึ่งแนะนำ</h2><p>รุ่นล่าสุดจากทุกแบรนด์ • ราคาตัวอย่างเพื่อการสาธิต</p></div>
+        <a class="link" href="#shop">ดูทั้งหมด →</a>
+      </div>
+      <div class="grid grid-4" id="featuredGrid"></div>
+    </div>
+
+    <div class="wrap section">
+      <div class="section-head">
+        <div><h2>มือสองคัดสภาพ</h2><p>แจ้งตำหนิจริง ประวัติใช้งานชัดเจน รับประกัน 30 วัน</p></div>
+        <a class="link" href="#used">ดูมือสองทั้งหมด →</a>
+      </div>
+      <div class="grid grid-4" id="homeUsedGrid"></div>
+    </div>
+
+    <div class="wrap section">
+      <div class="section-head">
+        <div><h2>บริการซ่อมที่เราถนัด</h2><p>ราคาเริ่มต้นรวมค่าแรง • ตรวจฟรีก่อนซ่อม</p></div>
+        <a class="link" href="#booking">จองคิว →</a>
+      </div>
+      <div class="grid grid-3" id="serviceGrid"></div>
+    </div>
+
+    <div class="wrap section">
+      <div class="section-head"><div><h2>จองคิวง่าย ๆ 3 ขั้นตอน</h2><p>ใช้เวลาไม่ถึง 2 นาที</p></div></div>
+      <ol class="steps">
+        <li><span class="step-num">1</span><h3>บอกอาการและรุ่นเครื่อง</h3><p>ระบบประเมินราคาและเวลาให้ทันที</p></li>
+        <li><span class="step-num">2</span><h3>เลือกวัน-เวลา และยืนยันราคา</h3><p>เห็นช่องเวลาที่ว่างและราคาก่อนจอง</p></li>
+        <li><span class="step-num">3</span><h3>รับคิวและติดตามสถานะ</h3><p>ใช้รหัสตั๋วตรวจสอบได้ทุกเมื่อ</p></li>
+      </ol>
+    </div>
+
+    <div class="wrap section">
+      <div class="loc-band">
+        <div class="loc-copy">
+          <span class="loc-pin" aria-hidden="true">◈</span>
+          <div>
+            <h2>มาหาเราที่ Chinphone</h2>
+            <p>เปิดทุกวัน 10:00 – 19:00 น. • กดปุ่มเพื่อเปิดเส้นทางใน Google Maps</p>
+          </div>
+        </div>
+        <div class="loc-actions">
+          <a class="btn btn-gold" href="https://maps.app.goo.gl/bECC8ZMKemVYC1wNA" target="_blank" rel="noopener">ดูเส้นทางมาที่ร้าน</a>
+          <a class="btn btn-ghost" href="tel:0659630125">โทรด่วน 065-963-0125</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SHOP (new) ================= -->
+  <section id="view-shop" class="view" hidden>
+    <div class="wrap section">
+      <div class="section-head">
+        <div><h2>มือถือใหม่ทั้งหมด</h2><p>ราคารวม VAT • ประกันศูนย์ไทย • ราคาตัวอย่าง</p></div>
+        <div class="tools">
+          <input id="searchInput" type="search" placeholder="ค้นหารุ่นหรือแบรนด์" aria-label="ค้นหาสินค้า" />
+          <select id="sortSelect" aria-label="เรียงลำดับ">
+            <option value="popular">ยอดนิยม</option>
+            <option value="low">ราคา: ต่ำ → สูง</option>
+            <option value="high">ราคา: สูง → ต่ำ</option>
+          </select>
+        </div>
+      </div>
+      <div class="chips" id="brandChips" aria-label="กรองตามแบรนด์"></div>
+      <div class="grid grid-4" id="productGrid"></div>
+      <p class="empty" id="shopEmpty" hidden>ไม่พบสินค้าที่ตรงกับเงื่อนไข</p>
+    </div>
+  </section>
+
+  <!-- ================= USED ================= -->
+  <section id="view-used" class="view" hidden>
+    <div class="wrap section">
+      <div class="section-head">
+        <div><h2>มือสองคัดสภาพ</h2><p>แจ้งเกรด ตำหนิ และประวัติการใช้งานทุกเครื่อง</p></div>
+        <div class="tools">
+          <input id="usedSearch" type="search" placeholder="ค้นหารุ่นมือสอง" aria-label="ค้นหามือสอง" />
+        </div>
+      </div>
+      <div class="chips" id="usedChips" aria-label="กรองมือสองตามแบรนด์"></div>
+      <div class="grid grid-4" id="usedGrid"></div>
+      <p class="empty" id="usedEmpty" hidden>ยังไม่มีเครื่องมือสองในหมวดนี้</p>
+    </div>
+  </section>
+
+  <!-- ================= PRODUCT ================= -->
+  <section id="view-product" class="view" hidden>
+    <div class="wrap section" id="productDetail"></div>
+  </section>
+
+  <!-- ================= USED DETAIL ================= -->
+  <section id="view-useddetail" class="view" hidden>
+    <div class="wrap section" id="usedDetail"></div>
+  </section>
+
+  <!-- ================= CART ================= -->
+  <section id="view-cart" class="view" hidden>
+    <div class="wrap section">
+      <div class="section-head"><div><h2>ตะกร้าสินค้า</h2><p>ตรวจสอบรายการก่อนชำระเงิน</p></div></div>
+      <div class="cart-layout">
+        <div class="card" id="cartList"></div>
+        <aside class="card summary">
+          <h3>สรุปคำสั่งซื้อ</h3>
+          <div class="sum-row"><span>ยอดรวมสินค้า</span><strong id="sumSubtotal">฿0</strong></div>
+          <div class="sum-row"><span>ค่าจัดส่ง</span><strong class="free">ฟรี</strong></div>
+          <div class="sum-row total"><span>ยอดชำระทั้งสิ้น</span><strong id="sumTotal">฿0</strong></div>
+          <a class="btn btn-gold btn-block" id="goCheckout" href="#checkout">ดำเนินการชำระเงิน</a>
+          <a class="link center" href="#shop">← เลือกสินค้าเพิ่ม</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CHECKOUT ================= -->
+  <section id="view-checkout" class="view" hidden>
+    <div class="wrap section">
+      <div class="section-head"><div><h2>ชำระเงิน</h2><p>กรอกข้อมูลจัดส่ง แล้วยืนยันคำสั่งซื้อ</p></div></div>
+
+      <div class="checkout-layout" id="checkoutLayout">
+        <form class="card form" id="checkoutForm" novalidate>
+          <h3>ข้อมูลผู้รับ</h3>
+          <div class="field"><label for="coName">ชื่อ-นามสกุล</label><input id="coName" autocomplete="name" placeholder="เช่น สมชาย ใจดี" /></div>
+          <div class="field"><label for="coPhone">เบอร์โทรศัพท์</label><input id="coPhone" inputmode="tel" autocomplete="tel" placeholder="08xxxxxxxx" /></div>
+          <div class="field field-full"><label for="coAddr">ที่อยู่จัดส่ง</label><textarea id="coAddr" rows="3" placeholder="บ้านเลขที่ ถนน แขวง/ตำบล เขต/อำเภอ จังหวัด รหัสไปรษณีย์"></textarea></div>
+          <div class="field field-full"><label for="coNote">หมายเหตุ <span class="hint">(ไม่บังคับ)</span></label><input id="coNote" placeholder="เช่น ฝากไว้ที่นิติบุคคล" /></div>
+          <p class="form-error" id="coError" role="alert" hidden></p>
+          <div class="field field-full">
+            <label class="check"><input type="checkbox" id="coAgree" /> <span>ยอมรับว่าข้อมูลนี้เป็นเดโม ยังไม่มีการตัดเงินจริง</span></label>
+          </div>
+          <button class="btn btn-gold btn-block" type="submit">ยืนยันสั่งซื้อ</button>
+        </form>
+
+        <aside class="card summary">
+          <h3>รายการสินค้า</h3>
+          <div id="checkoutItems"></div>
+          <div class="sum-row total"><span>ยอดชำระทั้งสิ้น</span><strong id="checkoutTotal">฿0</strong></div>
+          <p class="note">ชำระผ่าน PromptPay / บัตรเครดิต (ตัวอย่าง)</p>
+        </aside>
+      </div>
+
+      <div class="card success" id="orderSuccess" hidden></div>
+    </div>
+  </section>
+
+  <!-- ================= BOOKING ================= -->
+  <section id="view-booking" class="view" hidden>
+    <div class="wrap section">
+      <div class="section-head"><div><h2>จองคิวซ่อมมือถือ</h2><p>เลือกวัน-เวลา รู้ราคาก่อนยืนยัน</p></div></div>
+
+      <div class="booking-wrap" id="bookingWrap">
+        <ol class="wizard" id="wizardSteps">
+          <li class="active"><span>1</span>ข้อมูลเครื่อง</li>
+          <li><span>2</span>วันเวลาและยืนยัน</li>
+          <li><span>3</span>รับคิว</li>
+        </ol>
+
+        <form class="card form" id="bookingForm" novalidate>
+          <div class="step-panel" data-step="1">
+            <div class="field"><label for="bkModel">รุ่นเครื่อง</label><input id="bkModel" placeholder="เช่น iPhone 17 Pro Max, Galaxy S26 Ultra" /></div>
+            <div class="field"><label for="bkIssue">อาการที่พบ</label><select id="bkIssue"></select></div>
+            <div class="field field-full"><label for="bkNote">รายละเอียดเพิ่มเติม <span class="hint">(ไม่บังคับ)</span></label><textarea id="bkNote" rows="3" placeholder="เช่น จอแตกด้านขวา ยังทัชได้ปกติ"></textarea></div>
+            <div class="field field-full estimate-box">
+              <span>ราคาประเมินเบื้องต้น</span>
+              <strong id="bkEstimate">เลือกอาการเพื่อดูราคา</strong>
+              <small>ราคาจริงยืนยันโดยช่างหลังตรวจเครื่อง</small>
+            </div>
+            <p class="form-error" id="bkError1" role="alert" hidden></p>
+            <div class="form-foot">
+              <span class="muted">ขั้นที่ 1 จาก 2</span>
+              <button class="btn btn-gold" type="button" id="bkNext">ถัดไป: เลือกวันเวลา</button>
+            </div>
+          </div>
+
+          <div class="step-panel" data-step="2" hidden>
+            <div class="field"><label for="bkDate">วันที่นำเครื่องมา</label><input id="bkDate" type="date" /></div>
+            <div class="field"><label for="bkSlot">ช่วงเวลา</label><select id="bkSlot"></select></div>
+            <div class="field"><label for="bkName">ชื่อ-นามสกุล</label><input id="bkName" autocomplete="name" placeholder="เช่น สมชาย ใจดี" /></div>
+            <div class="field"><label for="bkPhone">เบอร์โทรศัพท์</label><input id="bkPhone" inputmode="tel" autocomplete="tel" placeholder="08xxxxxxxx" /></div>
+
+            <div class="field field-full">
+              <div class="confirm-box">
+                <h3>ยืนยันราคาซ่อม</h3>
+                <p>ราคาประเมินสำหรับ <strong id="cfIssue">-</strong> อยู่ที่ <strong id="cfPrice">-</strong><br />
+                ราคาอาจเปลี่ยนแปลงได้หลังช่างตรวจเครื่อง ทางร้านจะแจ้งและขออนุมัติก่อนเริ่มงานทุกครั้ง</p>
+                <label class="check"><input type="checkbox" id="bkAgree" /> <span>ข้าพเจ้ายอมรับราคาประเมินและเงื่อนไขการซ่อม</span></label>
+              </div>
+            </div>
+
+            <p class="form-error" id="bkError2" role="alert" hidden></p>
+            <div class="form-foot">
+              <button class="btn btn-ghost" type="button" id="bkBack">← ย้อนกลับ</button>
+              <button class="btn btn-gold" type="submit">ยืนยันจองคิว</button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <div class="card success" id="bookingSuccess" hidden></div>
+    </div>
+  </section>
+
+  <!-- ================= TRACK ================= -->
+  <section id="view-track" class="view" hidden>
+    <div class="wrap section">
+      <div class="section-head"><div><h2>ติดตามสถานะงานซ่อม</h2><p>กรอกรหัสตั๋วหรือเบอร์โทรที่ใช้จอง</p></div></div>
+      <form class="track-form" id="trackForm">
+        <input id="trackInput" placeholder="เช่น RP-261127-4821 หรือ 0812345678" aria-label="รหัสตั๋วหรือเบอร์โทร" />
+        <button class="btn btn-gold" type="submit">ตรวจสอบสถานะ</button>
+      </form>
+      <div class="track-result" id="trackResult" hidden></div>
+      <p class="empty" id="trackEmpty" hidden>ไม่พบข้อมูลคิวนี้ ลองตรวจรหัสอีกครั้ง หรือโทร 098-751-2399</p>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="view-contact" class="view" hidden>
+    <div class="wrap section">
+      <div class="section-head">
+        <div><h2 data-i18n="contact.title">ติดต่อ Chinphone</h2><p data-i18n="contact.sub">ช่องทางที่ตอบเร็วที่สุด และเส้นทางมาที่ร้าน</p></div>
+      </div>
+
+      <div class="contact-grid">
+        <a class="contact-card" href="tel:0987512399">
+          <span class="contact-kicker">Phone 01</span>
+          <strong>098-751-2399</strong>
+          <span data-i18n="contact.call">โทรสอบถามสินค้าและราคา</span>
+        </a>
+        <a class="contact-card" href="tel:0659630125">
+          <span class="contact-kicker">Phone 02</span>
+          <strong>065-963-0125</strong>
+          <span data-i18n="contact.call2">โทรด่วน / ติดตามงานซ่อม</span>
+        </a>
+        <a class="contact-card accent-line" href="https://line.me/R/ti/p/~Chinphone_89" target="_blank" rel="noopener">
+          <span class="contact-kicker">LINE</span>
+          <strong>@Chinphone_89</strong>
+          <span data-i18n="contact.line">เปิดแชตในแอป LINE โดยตรง</span>
+        </a>
+        <a class="contact-card" href="https://www.facebook.com/share/1A2custUmb/" target="_blank" rel="noopener">
+          <span class="contact-kicker">Facebook</span>
+          <strong>Chinphone</strong>
+          <span data-i18n="contact.fb">ดูความเคลื่อนไหวและข้อความล่าสุด</span>
+        </a>
+      </div>
+
+      <div class="contact-split">
+        <div class="card">
+          <h3 data-i18n="contact.hours">เวลาเปิดทำการ</h3>
+          <table class="hours-table">
+            <tbody>
+              <tr><th data-i18n="contact.everyday">ทุกวัน</th><td>10:00 – 19:00</td></tr>
+            </tbody>
+          </table>
+          <p class="note" data-i18n="contact.hoursNote">เวลาอาจเปลี่ยนในวันหยุดนักขัตฤกษ์ กรุณาโทรยืนยันก่อนเดินทาง</p>
+          <h3 style="margin-top:24px" data-i18n="contact.find">มาที่ร้าน</h3>
+          <p class="muted" data-i18n="contact.findNote">กดปุ่มด้านล่างเพื่อเปิดเส้นทางใน Google Maps</p>
+          <a class="btn btn-gold" href="https://maps.app.goo.gl/bECC8ZMKemVYC1wNA" target="_blank" rel="noopener" data-i18n="contact.maps">ดูเส้นทางใน Google Maps</a>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="contact.help">ต้องการความช่วยเหลือเรื่องอะไร</h3>
+          <ul class="help-list">
+            <li><strong data-i18n="contact.h1">สินค้าและราคา</strong><span data-i18n="contact.h1d">สอบถามสต็อก สี และโปรโมชันผ่าน LINE หรือโทร</span></li>
+            <li><strong data-i18n="contact.h2">งานซ่อม</strong><span data-i18n="contact.h2d">จองคิวออนไลน์แล้วติดตามสถานะด้วยรหัสตั๋ว</span></li>
+            <li><strong data-i18n="contact.h3">ระบบเว็บไซต์</strong><span data-i18n="contact.h3d">ถ้าจองคิวหรือสั่งซื้อไม่ได้ ให้แจ้งปัญหาที่หน้า “แจ้งปัญหา”</span></li>
+          </ul>
+          <a class="btn btn-ghost btn-block" href="#issue" data-i18n="contact.issue">ไปที่หน้าแจ้งปัญหา</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ISSUE REPORT ================= -->
+  <section id="view-issue" class="view" hidden>
+    <div class="wrap section">
+      <div class="section-head">
+        <div><h2 data-i18n="issue.title">แจ้งปัญหา</h2><p data-i18n="issue.sub">บอกเราว่าติดอะไรอยู่ เราจะตอบกลับผ่านช่องทางที่ให้ไว้</p></div>
+      </div>
+
+      <div class="issue-layout">
+        <form class="card form" id="issueForm" novalidate>
+          <div class="field"><label for="isName" data-i18n="issue.name">ชื่อผู้แจ้ง</label><input id="isName" autocomplete="name" placeholder="เช่น สมชาย ใจดี" /></div>
+          <div class="field"><label for="isPhone" data-i18n="issue.phone">เบอร์โทรหรือ LINE</label><input id="isPhone" inputmode="tel" placeholder="08xxxxxxxx" /></div>
+          <div class="field"><label for="isType" data-i18n="issue.type">ประเภทปัญหา</label>
+            <select id="isType">
+              <option value="booking" data-i18n="issue.t1">จองคิวซ่อมไม่ได้</option>
+              <option value="order" data-i18n="issue.t2">สั่งซื้อ / ชำระเงินไม่ได้</option>
+              <option value="used" data-i18n="issue.t3">ข้อมูลสินค้ามือสองไม่ถูกต้อง</option>
+              <option value="display" data-i18n="issue.t4">หน้าเว็บแสดงผลผิดปกติ</option>
+              <option value="other" data-i18n="issue.t5">อื่น ๆ</option>
+            </select>
+          </div>
+          <div class="field"><label for="isRef" data-i18n="issue.ref">รหัสคิวหรือเลขออเดอร์ <span class="hint">(ถ้ามี)</span></label><input id="isRef" placeholder="เช่น RP-261127-4821" /></div>
+          <div class="field field-full"><label for="isDetail" data-i18n="issue.detail">รายละเอียด</label><textarea id="isDetail" rows="5" placeholder="อธิบายขั้นตอนที่ทำก่อนเกิดปัญหา และข้อความแจ้งเตือนที่เห็น"></textarea></div>
+          <p class="form-error" id="isError" role="alert" hidden></p>
+          <div class="form-foot">
+            <span class="muted small" data-i18n="issue.note">เดโม: ข้อความจะถูกเก็บในเบราว์เซอร์นี้ และส่งต่อผ่าน LINE ได้</span>
+            <button class="btn btn-gold" type="submit" data-i18n="issue.submit">ส่งเรื่องแจ้งปัญหา</button>
+          </div>
+        </form>
+
+        <div class="card success issue-success" id="issueSuccess" hidden></div>
+
+        <aside class="card issue-side">
+          <h3 data-i18n="issue.sideTitle">ช่องทางด่วน</h3>
+          <p class="muted" data-i18n="issue.sideNote">ถ้าเป็นเรื่องเร่งด่วน โดยเฉพาะเครื่องที่ฝากซ่อม โทรหาเราได้เลย</p>
+          <a class="btn btn-ghost btn-block" href="tel:0659630125">065-963-0125</a>
+          <a class="btn btn-ghost btn-block" href="tel:0987512399">098-751-2399</a>
+          <a class="btn-line btn-block" href="https://line.me/R/ti/p/~Chinphone_89" target="_blank" rel="noopener">แชต LINE</a>
+          <p class="note" data-i18n="issue.privacy">เราใช้ข้อมูลนี้เพื่อติดต่อกลับเรื่องที่แจ้งเท่านั้น</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ADMIN ================= -->
+  <section id="view-admin" class="view" hidden>
+    <div class="wrap section">
+      <div class="section-head"><div><h2>แผงควบคุมแอดมิน</h2><p>จัดการราคา สต็อก ราคาซ่อม และสินค้ามือสอง</p></div></div>
+
+      <div class="card gate" id="adminGate">
+        <h3>เข้าสู่โหมดแอดมิน</h3>
+        <p class="muted">เดโม: รหัสผ่านคือ <code>1234</code> — ต้องเปลี่ยนก่อนใช้งานจริง</p>
+        <div class="gate-row">
+          <input id="adminPin" type="password" inputmode="numeric" placeholder="กรอกรหัสผ่าน" aria-label="รหัสผ่านแอดมิน" />
+          <button class="btn btn-gold" id="adminLogin" type="button">เข้าสู่ระบบ</button>
+        </div>
+        <p class="form-error" id="adminError" hidden></p>
+      </div>
+
+      <div id="adminPanel" hidden>
+        <div class="stats" id="adminStats"></div>
+
+        <div class="admin-tabs" id="adminTabs" role="tablist" aria-label="หมวดจัดการ">
+          <button type="button" class="active" data-atab="queue" role="tab">คิวซ่อม &amp; ออเดอร์</button>
+          <button type="button" data-atab="products" role="tab">ราคามือหนึ่ง</button>
+          <button type="button" data-atab="repairs" role="tab">ราคาซ่อม</button>
+          <button type="button" data-atab="used" role="tab">สินค้ามือสอง</button>
+        </div>
+
+        <div class="admin-pane" data-apane="queue">
+          <div class="card admin-card">
+            <div class="admin-head">
+              <h3>คิวซ่อม</h3>
+              <div class="tools">
+                <input id="adminDate" type="date" aria-label="กรองตามวันที่" />
+                <select id="adminStatus" aria-label="กรองตามสถานะ">
+                  <option value="all">ทุกสถานะ</option>
+                </select>
+                <button class="btn btn-ghost btn-sm" id="adminLogout" type="button">ออกจากโหมดแอดมิน</button>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="table">
+                <thead><tr><th>คิว</th><th>ลูกค้า</th><th>เครื่อง / อาการ</th><th>นัด</th><th>ราคา</th><th>สถานะ</th><th></th></tr></thead>
+                <tbody id="adminQueue"></tbody>
+              </table>
+            </div>
+            <p class="empty" id="adminEmpty" hidden>ไม่มีคิวตามเงื่อนไขที่เลือก</p>
+          </div>
+
+          <div class="card admin-card">
+            <h3>คำสั่งซื้อล่าสุด</h3>
+            <div class="table-wrap">
+              <table class="table">
+                <thead><tr><th>เลขที่</th><th>ลูกค้า</th><th>รายการ</th><th>ยอดรวม</th><th>เวลา</th></tr></thead>
+                <tbody id="adminOrders"></tbody>
+              </table>
+            </div>
+            <p class="empty" id="adminOrdersEmpty" hidden>ยังไม่มีคำสั่งซื้อ</p>
+          </div>
+        </div>
+
+        <div class="admin-pane" data-apane="products" hidden>
+          <div class="card admin-card">
+            <div class="admin-head">
+              <h3>แก้ไขราคา / สต็อกมือหนึ่ง</h3>
+              <div class="tools"><button class="btn btn-gold btn-sm" id="saveAllPrices" type="button">บันทึกราคาทั้งหมด</button></div>
+            </div>
+            <p class="admin-note">แก้ตัวเลขในช่องแล้วกดบันทึก — ราคามีผลกับหน้าร้านทันที (เก็บในเบราว์เซอร์นี้)</p>
+            <div class="table-wrap">
+              <table class="table">
+                <thead><tr><th>สินค้า</th><th>แบรนด์</th><th>ราคา (฿)</th><th>ราคาเดิม (฿)</th><th>สต็อก</th></tr></thead>
+                <tbody id="adminProducts"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="admin-pane" data-apane="repairs" hidden>
+          <div class="card admin-card">
+            <div class="admin-head"><h3>ราคาซ่อมตามอาการ</h3></div>
+            <p class="admin-note">แก้ราคาต่ำสุด–สูงสุด แล้วกดบันทึก ระบบจองคิวจะใช้ราคานี้ทันที</p>
+            <div class="table-wrap">
+              <table class="table">
+                <thead><tr><th>อาการ</th><th>ราคาต่ำสุด (฿)</th><th>ราคาสูงสุด (฿)</th><th></th></tr></thead>
+                <tbody id="adminIssues"></tbody>
+              </table>
+            </div>
+            <form class="inline-form" id="addIssueForm">
+              <input id="newIssueLabel" placeholder="ชื่ออาการใหม่ เช่น เปลี่ยนลำโพง" aria-label="ชื่ออาการใหม่" />
+              <input id="newIssueMin" type="number" min="0" step="10" placeholder="ต่ำสุด" aria-label="ราคาต่ำสุด" />
+              <input id="newIssueMax" type="number" min="0" step="10" placeholder="สูงสุด" aria-label="ราคาสูงสุด" />
+              <button class="btn btn-gold btn-sm" type="submit">เพิ่มอาการ</button>
+            </form>
+            <p class="form-error" id="issueError" hidden></p>
+          </div>
+        </div>
+
+        <div class="admin-pane" data-apane="used" hidden>
+          <div class="card admin-card">
+            <div class="admin-head"><h3>เพิ่ม / แก้ไขเครื่องมือสอง</h3></div>
+            <form class="form admin-form" id="usedForm" novalidate>
+              <input type="hidden" id="uId" />
+              <div class="field"><label for="uName">รุ่น</label><input id="uName" placeholder="เช่น iPhone 15 Pro Max" /></div>
+              <div class="field"><label for="uBrand">แบรนด์</label><input id="uBrand" placeholder="เช่น Apple" /></div>
+              <div class="field"><label for="uStorage">ความจุ</label><input id="uStorage" placeholder="256GB" /></div>
+              <div class="field"><label for="uColor">สี</label><input id="uColor" placeholder="Natural Titanium" /></div>
+              <div class="field"><label for="uGrade">เกรดสภาพ</label>
+                <select id="uGrade">
+                  <option value="A">A — แทบไม่มีรอย</option>
+                  <option value="B">B — รอยเล็กน้อย</option>
+                  <option value="C">C — รอยชัด / มีตำหนิ</option>
+                </select>
+              </div>
+              <div class="field"><label for="uBattery">สุขภาพแบตเตอรี่ (%)</label><input id="uBattery" type="number" min="1" max="100" placeholder="92" /></div>
+              <div class="field"><label for="uPrice">ราคาขาย (฿)</label><input id="uPrice" type="number" min="0" step="100" placeholder="25900" /></div>
+              <div class="field"><label for="uOldPrice">ราคาปกติ / ราคาใหม่ (฿)</label><input id="uOldPrice" type="number" min="0" step="100" placeholder="32900" /></div>
+              <div class="field field-full"><label for="uDefects">ตำหนิ <span class="hint">(คั่นด้วยจุลภาค)</span></label><input id="uDefects" placeholder="รอยขนแมวที่มุมขวาล่าง, ฝาหลังมีรอยเล็ก" /></div>
+              <div class="field field-full"><label for="uHistory">ประวัติการใช้งาน</label><textarea id="uHistory" rows="2" placeholder="ใช้งาน 8 เดือน เปลี่ยนแบตศูนย์มาแล้ว 1 ครั้ง"></textarea></div>
+              <div class="field field-full"><label for="uImage">รูปสินค้า <span class="hint">(jpg/png สูงสุด ~1MB)</span></label>
+                <input id="uImage" type="file" accept="image/*" />
+                <small class="hint">ถ้าไม่ใส่รูป ระบบจะแสดงภาพเครื่องตามสีที่กรอกให้อัตโนมัติ</small>
+              </div>
+              <div class="field field-full" id="uPreviewWrap" hidden>
+                <img id="uPreview" alt="ตัวอย่างรูปสินค้า" class="u-preview" loading="lazy" />
+              </div>
+              <p class="form-error" id="uError" hidden></p>
+              <div class="form-foot">
+                <button class="btn btn-ghost" type="button" id="uReset">ล้างฟอร์ม</button>
+                <button class="btn btn-gold" type="submit" id="uSubmit">บันทึกเครื่องมือสอง</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card admin-card">
+            <div class="admin-head"><h3>รายการมือสองทั้งหมด</h3></div>
+            <div class="table-wrap">
+              <table class="table">
+                <thead><tr><th>รุ่น</th><th>เกรด</th><th>ราคา</th><th>สถานะ</th><th></th></tr></thead>
+                <tbody id="adminUsed"></tbody>
+              </table>
+            </div>
+            <p class="empty" id="adminUsedEmpty" hidden>ยังไม่มีเครื่องมือสอง</p>
+          </div>
+        </div>
+
+        <div class="admin-foot">
+          <button class="link-btn" id="resetDemo" type="button">ล้างข้อมูลตัวอย่างทั้งหมด</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <div>
+      <p class="ftr-brand">Chinphone</p>
+      <p data-i18n="ftr.about">ร้านมือถือพรีเมียมและศูนย์ซ่อมมือถือ<br />เปิดทุกวัน 10:00 – 19:00 น.</p>
+      <a class="ftr-map" href="https://maps.app.goo.gl/bECC8ZMKemVYC1wNA" target="_blank" rel="noopener" data-i18n="ftr.map">◈ ดูเส้นทางมาที่ร้าน</a>
+    </div>
+    <div>
+      <p class="ftr-head" data-i18n="ftr.contact">ติดต่อ</p>
+      <p><a href="tel:0987512399">098-751-2399</a><br />
+        <a href="tel:0659630125">065-963-0125</a><br />
+        LINE: <a href="https://line.me/R/ti/p/~Chinphone_89" target="_blank" rel="noopener">Chinphone_89</a><br />
+        <a href="https://www.facebook.com/share/1A2custUmb/" target="_blank" rel="noopener">Facebook</a></p>
+    </div>
+    <div>
+      <p class="ftr-head" data-i18n="ftr.menu">เมนู</p>
+      <p class="ftr-links">
+        <a href="#shop" data-i18n="nav.new">มือหนึ่ง</a>
+        <a href="#used" data-i18n="nav.used">มือสอง</a>
+        <a href="#booking" data-i18n="nav.booking">จองคิวซ่อม</a>
+        <a href="#track" data-i18n="nav.track">ติดตามคิว</a>
+        <a href="#contact" data-i18n="nav.contact">ติดต่อเรา</a>
+        <a href="#issue" data-i18n="nav.issue">แจ้งปัญหา</a>
+      </p>
+    </div>
+    <div>
+      <p class="ftr-head" data-i18n="ftr.demo">เกี่ยวกับเดโมนี้</p>
+      <p data-i18n="ftr.demoNote">สินค้า ราคา คิว และคำสั่งซื้อเป็นข้อมูลตัวอย่าง เก็บในเบราว์เซอร์ของคุณ (localStorage) ไม่มีเซิร์ฟเวอร์หรือการชำระเงินจริง</p>
+    </div>
+  </div>
+</footer>
+
+<!-- login / device memory (demo) -->
+<div class="modal" id="loginModal" hidden>
+  <div class="modal-scrim" data-close-login></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <button class="modal-x" type="button" data-close-login aria-label="ปิด">×</button>
+
+    <div data-login-step="1">
+      <p class="pill">Chinphone ID</p>
+      <h2 id="loginTitle">เข้าสู่ระบบ</h2>
+      <p class="muted">กรอกชื่อและเบอร์โทรเพื่อให้ร้านติดต่อกลับและเก็บประวัติการจองไว้กับคุณ</p>
+      <form class="login-form" id="loginForm" novalidate>
+        <div class="field"><label for="lgName">ชื่อที่ใช้ติดต่อ</label><input id="lgName" autocomplete="name" placeholder="เช่น สมชาย ใจดี" /></div>
+        <div class="field"><label for="lgPhone">เบอร์โทรศัพท์</label><input id="lgPhone" inputmode="tel" autocomplete="tel" placeholder="08xxxxxxxx" /></div>
+        <label class="check"><input type="checkbox" id="lgRemember" /> <span>จำอุปกรณ์นี้ไว้ในเบราว์เซอร์ (ไม่ต้องกรอกใหม่ครั้งหน้า)</span></label>
+        <p class="form-error" id="lgError" role="alert" hidden></p>
+        <button class="btn btn-gold btn-block" type="submit">ตรวจสอบข้อมูล</button>
+      </form>
+      <p class="note">เดโมนี้ไม่มีรหัสผ่านและไม่มีเซิร์ฟเวอร์ ข้อมูลจึงอยู่ในเครื่องคุณเท่านั้น</p>
+    </div>
+
+    <div data-login-step="2" hidden>
+      <p class="pill">ยืนยันก่อนเข้าสู่ระบบ</p>
+      <h2>ตรวจสอบข้อมูลอีกครั้ง</h2>
+      <div class="rows">
+        <div><span>ชื่อ</span><strong id="lgCfName">-</strong></div>
+        <div><span>เบอร์โทร</span><strong id="lgCfPhone">-</strong></div>
+        <div><span>อุปกรณ์</span><strong id="lgCfDevice">-</strong></div>
+      </div>
+      <p class="muted small">เมื่อยืนยันแล้ว ระบบจะจดจำชื่อและเบอร์นี้ไว้กับเบราว์เซอร์ของคุณ และใช้เติมข้อมูลในหน้าจองคิว/สั่งซื้อให้อัตโนมัติ</p>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" id="lgBack">แก้ไขข้อมูล</button>
+        <button class="btn btn-gold" type="button" id="lgConfirm">ยืนยันเข้าสู่ระบบ</button>
+      </div>
+    </div>
+
+    <div data-login-step="3" hidden>
+      <p class="pill">เข้าสู่ระบบแล้ว</p>
+      <h2 id="lgHello">สวัสดี</h2>
+      <p class="muted" id="lgMeta">-</p>
+      <div class="rows">
+        <div><span>สถานะ</span><strong>ผู้ใช้ทั่วไป (เดโม)</strong></div>
+        <div><span>อุปกรณ์นี้</span><strong id="lgDeviceState">-</strong></div>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close-login>ปิด</button>
+        <button class="btn btn-gold" type="button" id="lgLogout">ออกจากระบบ</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="i18n-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
