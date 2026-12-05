@@ -2117,4 +2117,49 @@
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
+})
+();/* Chinphone Shop - เชื่อมข้อมูลสินค้าจาก Google Sheets (มือ 1 และ มือ 2) */
+(() => {
+  const SHEET_ID = "19dOHk4aSSvY7iYJWheyV_col7etI2pDdWZ5buzH09VA";
+  const SHEETS = {
+    newPhones: "มือ1",
+    usedPhones: "มือ2"
+  };
+
+  function driveDirectUrl(url) {
+    if (!url) return "";
+    const match = String(url).match(/\/d\/([a-zA-Z0-9_-]+)/) || String(url).match(/[?&]id=([a-zA-Z0-9_-]+)/);
+    if (match && match[1]) {
+      return `https://lh3.googleusercontent.com/d/${match[1]}`;
+    }
+    return String(url).trim();
+  }
+
+  function parseGvizRows(text) {
+    const jsonStr = text.replace(/^[^(]+\(/, "").replace(/\);?\s*$/, "");
+    const data = JSON.parse(jsonStr);
+    const cols = (data.table.cols || []).map((c) => (c.label || "").trim());
+    return (data.table.rows || []).map((r) => {
+      const obj = {};
+      (r.c || []).forEach((cell, idx) => {
+        const key = cols[idx] || `col_${idx}`;
+        obj[key] = cell && cell.v !== null && cell.v !== undefined ? cell.v : "";
+      });
+      return obj;
+    });
+  }
+
+  async function fetchSheetTab(sheetName) {
+    const url = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:json&sheet=${encodeURIComponent(sheetName)}`;
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`ไม่สามารถโหลดชีต ${sheetName} ได้`);
+    const txt = await res.text();
+    return parseGvizRows(txt);
+  }
+
+  window.ChinphoneSheetDB = {
+    getNewPhones: () => fetchSheetTab(SHEETS.newPhones),
+    getUsedPhones: () => fetchSheetTab(SHEETS.usedPhones),
+    toImageUrl: driveDirectUrl
+  };
 })();
